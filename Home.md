@@ -1,4 +1,4 @@
-__Utensil__ is a free [BSD](../tree/main/LICENSE) suite of tools for Linux command-line development, focusing on C/C++ development. It currently has 5 command line tools: 
+__Utensil__ is a free [(BSD)](../tree/main/LICENSE) suite of tools for Linux command-line development, focusing on C/C++ development. It currently has 5 command line tools: 
 + [Spatula](Spatula)
 + [Fork](Fork)
 + Knife
