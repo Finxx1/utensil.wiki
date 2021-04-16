@@ -1,0 +1,11 @@
+__Utensil__ is a free (BSD2) suite of tools for Linux command-line development, focusing on C/C++ development. It currently has 5 command line tools: 
++ Spatula
++ Fork
++ Knife
++ Spoon
++ Spatula
+
+To call an app, use the `utensil` prefix. Ex:
+```bash
+utensil whisk main.c
+```
