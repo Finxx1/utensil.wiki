@@ -1,5 +1,5 @@
 __Utensil__ is a free (BSD2) suite of tools for Linux command-line development, focusing on C/C++ development. It currently has 5 command line tools: 
-+ Spatula
++ [Spatula](../Spatula)
 + Fork
 + Knife
 + Spoon
