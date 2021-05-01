@@ -3,4 +3,4 @@ __Fork__ is a part of [Utensil](https://www.github.com/Finxx1/utensil/wiki). It 
 # Usage
 > utensil fork [FileName]
 # Detection method
-Fork first reads the file's data into an array. Then the array is transformed into a 2D array. Fork will then loop over all the lines and see if the line end with any of the four character: `>;{}`.
+Fork first reads the file's data into an array. Then the array is transformed into a 2D array. Fork will then loop over all the lines and see if the line ends with any of these four characters: `>;{}`.
