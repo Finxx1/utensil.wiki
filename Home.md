@@ -3,7 +3,7 @@ __Utensil__ is a free [(BSD)](../tree/main/LICENSE) suite of tools for Linux com
 + [Fork](Fork)
 + [Knife](Knife)
 + [Spoon](Spoon)
-+ Whisk
++ [Whisk](Whisk)
 
 To call an app, use the `utensil` prefix. Ex:
 ```bash
